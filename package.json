@@ -1,0 +1,14 @@
+{
+  "name": "authenticator-export-decoder",
+  "version": "1.0.0",
+  "description": "Offline, single-file decoder for Google Authenticator export QR codes",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "python3 scripts/build.py"
+  },
+  "dependencies": {
+    "jsqr": "1.4.0",
+    "zxing-wasm": "3.1.8"
+  }
+}
